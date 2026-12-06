@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - wangyu
   type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 46.105.222.153
+- name: 🇫🇷 法国 (France) 02 - wangyu
+  type: vmess
   server: 162.19.82.57
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,25 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 162.19.82.57
-- name: 🇫🇷 法国 (France) 02 - wangyu
-  type: vmess
-  server: 91.134.35.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.134.35.72
 - name: 🇫🇷 法国 (France) 03 - wangyu
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 04 - wangyu
   type: vmess
   server: 46.105.222.156
   port: 1270
@@ -44,49 +37,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 46.105.222.156
-- name: 🇫🇷 法国 (France) 05 - wangyu
+- name: 🇫🇷 法国 (France) 04 - wangyu
   type: ss
-  server: 23.162.152.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-  udp: true
-- name: 🇫🇷 法国 (France) 06 - wangyu
-  type: ss
-  server: 167.17.64.175
+  server: 23.162.152.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 07 - wangyu
+- name: 🇫🇷 法国 (France) 05 - wangyu
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 06 - wangyu
   type: ss
   server: 167.17.64.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 08 - wangyu
-  type: ss
-  server: leviko-fr5455.shopingggg.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-  udp: true
-- name: 🇫🇷 法国 (France) 09 - wangyu
+- name: 🇫🇷 法国 (France) 07 - wangyu
   type: ss
   server: 172.99.189.142
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 10 - wangyu
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 11 - wangyu
+- name: 🇫🇷 法国 (France) 08 - wangyu
   type: vmess
   server: 46.105.222.155
   port: 1270
@@ -97,7 +76,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 12 - wangyu
+- name: 🇫🇷 法国 (France) 09 - wangyu
   type: vmess
   server: 46.105.222.155
   port: 1270
@@ -108,52 +87,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 46.105.222.155
-- name: 🇫🇷 法国 (France) 13 - wangyu
-  type: vmess
-  server: 46.105.222.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 46.105.222.153
-- name: 🇫🇷 法国 (France) 14 - wangyu
-  type: vless
-  server: 108.158.198.2
-  port: 443
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dkfsoyk9ju2as.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-- name: 🇫🇷 法国 (France) 15 - wangyu
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 16 - wangyu
-  type: ss
-  server: 23.162.152.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 17 - wangyu
+- name: 🇫🇷 法国 (France) 10 - wangyu
   type: vless
   server: 51.77.217.70
   port: 2053
@@ -165,14 +99,32 @@ proxies:
     public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 18 - wangyu
+- name: 🇫🇷 法国 (France) 11 - wangyu
+  type: vmess
+  server: 91.134.35.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.35.72
+- name: 🇫🇷 法国 (France) 12 - wangyu
   type: ss
-  server: 38.109.228.110
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 🇫🇷 法国 (France) 13 - wangyu
+  type: ss
+  server: 167.17.64.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 19 - wangyu
+- name: 🇫🇷 法国 (France) 14 - wangyu
   type: vmess
   server: 46.105.222.157
   port: 1270
@@ -183,21 +135,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 46.105.222.157
-- name: 🇫🇷 法国 (France) 20 - wangyu
+- name: 🇫🇷 法国 (France) 15 - wangyu
   type: ss
-  server: 167.17.64.27
+  server: 167.17.64.175
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 21 - wangyu
+- name: 🇫🇷 法国 (France) 16 - wangyu
   type: ss
   server: 23.162.152.245
   port: 443
   cipher: chacha20-ietf-poly1305
   password: ySGkGhr2sKHV
   udp: true
-- name: 🇫🇷 法国 (France) 22 - wangyu
+- name: 🇫🇷 法国 (France) 17 - wangyu
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 18 - wangyu
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 19 - wangyu
+  type: ss
+  server: leviko-fr5455.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 🇫🇷 法国 (France) 20 - wangyu
   type: vless
   server: 138.124.70.41
   port: 14430
@@ -235,8 +208,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 18 - wangyu
   - 🇫🇷 法国 (France) 19 - wangyu
   - 🇫🇷 法国 (France) 20 - wangyu
-  - 🇫🇷 法国 (France) 21 - wangyu
-  - 🇫🇷 法国 (France) 22 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -262,7 +233,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 18 - wangyu
   - 🇫🇷 法国 (France) 19 - wangyu
   - 🇫🇷 法国 (France) 20 - wangyu
-  - 🇫🇷 法国 (France) 21 - wangyu
-  - 🇫🇷 法国 (France) 22 - wangyu
 rules:
 - MATCH,PROXIES
