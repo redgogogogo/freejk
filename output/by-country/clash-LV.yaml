@@ -1,0 +1,626 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇻 LV 01 - wangyu
+  type: vless
+  server: 31.57.27.38
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 02 - wangyu
+  type: vless
+  server: 104.252.127.58
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 03 - wangyu
+  type: vless
+  server: dl.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dl.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: dl.plumstatic.com
+- name: 🇱🇻 LV 04 - wangyu
+  type: vless
+  server: 31.59.41.193
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 05 - wangyu
+  type: vless
+  server: 31.57.105.140
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 06 - wangyu
+  type: vless
+  server: 31.56.113.17
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 07 - wangyu
+  type: vless
+  server: 89.125.76.10
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 08 - wangyu
+  type: vless
+  server: 141.98.161.36
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 09 - wangyu
+  type: vless
+  server: 31.57.26.96
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 10 - wangyu
+  type: vless
+  server: 85.31.102.163
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 11 - wangyu
+  type: vless
+  server: 94.183.190.163
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 12 - wangyu
+  type: vless
+  server: 46.249.103.176
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 13 - wangyu
+  type: vless
+  server: 81.85.74.208
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 14 - wangyu
+  type: vless
+  server: 193.168.197.68
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 15 - wangyu
+  type: vless
+  server: 188.253.22.211
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 16 - wangyu
+  type: vless
+  server: 188.253.23.41
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 17 - wangyu
+  type: vless
+  server: 206.168.215.172
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 18 - wangyu
+  type: vless
+  server: 185.242.107.169
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 19 - wangyu
+  type: vless
+  server: 31.57.106.126
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 20 - wangyu
+  type: vless
+  server: 185.104.250.9
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 21 - wangyu
+  type: vless
+  server: 46.8.236.208
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 22 - wangyu
+  type: vless
+  server: 185.186.78.15
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 23 - wangyu
+  type: vless
+  server: 5.175.236.36
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 24 - wangyu
+  type: vless
+  server: 158.179.206.143
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 25 - wangyu
+  type: vless
+  server: 185.230.190.148
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 26 - wangyu
+  type: vless
+  server: 5.175.236.58
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 27 - wangyu
+  type: vless
+  server: 31.58.137.94
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 28 - wangyu
+  type: vless
+  server: 31.57.24.217
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 29 - wangyu
+  type: vless
+  server: 31.58.77.150
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 30 - wangyu
+  type: vless
+  server: 217.177.34.98
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 31 - wangyu
+  type: vless
+  server: 37.203.209.42
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 32 - wangyu
+  type: vless
+  server: 193.68.89.220
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 33 - wangyu
+  type: vless
+  server: 46.8.228.102
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 34 - wangyu
+  type: vless
+  server: 185.135.86.41
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 35 - wangyu
+  type: vless
+  server: 194.58.34.139
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 36 - wangyu
+  type: vless
+  server: s3.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s3.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: s3.plumstatic.com
+- name: 🇱🇻 LV 37 - wangyu
+  type: vless
+  server: 193.124.22.212
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 38 - wangyu
+  type: vless
+  server: 31.56.206.215
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇻 LV 01 - wangyu
+  - 🇱🇻 LV 02 - wangyu
+  - 🇱🇻 LV 03 - wangyu
+  - 🇱🇻 LV 04 - wangyu
+  - 🇱🇻 LV 05 - wangyu
+  - 🇱🇻 LV 06 - wangyu
+  - 🇱🇻 LV 07 - wangyu
+  - 🇱🇻 LV 08 - wangyu
+  - 🇱🇻 LV 09 - wangyu
+  - 🇱🇻 LV 10 - wangyu
+  - 🇱🇻 LV 11 - wangyu
+  - 🇱🇻 LV 12 - wangyu
+  - 🇱🇻 LV 13 - wangyu
+  - 🇱🇻 LV 14 - wangyu
+  - 🇱🇻 LV 15 - wangyu
+  - 🇱🇻 LV 16 - wangyu
+  - 🇱🇻 LV 17 - wangyu
+  - 🇱🇻 LV 18 - wangyu
+  - 🇱🇻 LV 19 - wangyu
+  - 🇱🇻 LV 20 - wangyu
+  - 🇱🇻 LV 21 - wangyu
+  - 🇱🇻 LV 22 - wangyu
+  - 🇱🇻 LV 23 - wangyu
+  - 🇱🇻 LV 24 - wangyu
+  - 🇱🇻 LV 25 - wangyu
+  - 🇱🇻 LV 26 - wangyu
+  - 🇱🇻 LV 27 - wangyu
+  - 🇱🇻 LV 28 - wangyu
+  - 🇱🇻 LV 29 - wangyu
+  - 🇱🇻 LV 30 - wangyu
+  - 🇱🇻 LV 31 - wangyu
+  - 🇱🇻 LV 32 - wangyu
+  - 🇱🇻 LV 33 - wangyu
+  - 🇱🇻 LV 34 - wangyu
+  - 🇱🇻 LV 35 - wangyu
+  - 🇱🇻 LV 36 - wangyu
+  - 🇱🇻 LV 37 - wangyu
+  - 🇱🇻 LV 38 - wangyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇻 LV 01 - wangyu
+  - 🇱🇻 LV 02 - wangyu
+  - 🇱🇻 LV 03 - wangyu
+  - 🇱🇻 LV 04 - wangyu
+  - 🇱🇻 LV 05 - wangyu
+  - 🇱🇻 LV 06 - wangyu
+  - 🇱🇻 LV 07 - wangyu
+  - 🇱🇻 LV 08 - wangyu
+  - 🇱🇻 LV 09 - wangyu
+  - 🇱🇻 LV 10 - wangyu
+  - 🇱🇻 LV 11 - wangyu
+  - 🇱🇻 LV 12 - wangyu
+  - 🇱🇻 LV 13 - wangyu
+  - 🇱🇻 LV 14 - wangyu
+  - 🇱🇻 LV 15 - wangyu
+  - 🇱🇻 LV 16 - wangyu
+  - 🇱🇻 LV 17 - wangyu
+  - 🇱🇻 LV 18 - wangyu
+  - 🇱🇻 LV 19 - wangyu
+  - 🇱🇻 LV 20 - wangyu
+  - 🇱🇻 LV 21 - wangyu
+  - 🇱🇻 LV 22 - wangyu
+  - 🇱🇻 LV 23 - wangyu
+  - 🇱🇻 LV 24 - wangyu
+  - 🇱🇻 LV 25 - wangyu
+  - 🇱🇻 LV 26 - wangyu
+  - 🇱🇻 LV 27 - wangyu
+  - 🇱🇻 LV 28 - wangyu
+  - 🇱🇻 LV 29 - wangyu
+  - 🇱🇻 LV 30 - wangyu
+  - 🇱🇻 LV 31 - wangyu
+  - 🇱🇻 LV 32 - wangyu
+  - 🇱🇻 LV 33 - wangyu
+  - 🇱🇻 LV 34 - wangyu
+  - 🇱🇻 LV 35 - wangyu
+  - 🇱🇻 LV 36 - wangyu
+  - 🇱🇻 LV 37 - wangyu
+  - 🇱🇻 LV 38 - wangyu
+rules:
+- MATCH,PROXIES
