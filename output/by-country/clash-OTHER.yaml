@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - wangyu
   type: vless
-  server: 172.64.150.13
+  server: 104.17.145.145
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -20,73 +20,63 @@ proxies:
       Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 02 - wangyu
   type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 104.26.14.111
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: site.check-looks.space
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 03 - wangyu
   type: vless
-  server: oracle.585456.xyz
+  server: 104.21.76.177
   port: 443
-  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: oracle.585456.xyz
+  servername: crazy.nursatkurylys.kz
   network: ws
   ws-opts:
-    path: /oracle-ws
+    path: /api/v4/f9853951e81cad0a
     headers:
-      Host: oracle.585456.xyz
+      Host: crazy.nursatkurylys.kz
 - name: 🌐 其他地区 (Other) 04 - wangyu
   type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.16.10.56
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: site.check-looks.space
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - wangyu
-  type: vless
-  server: 104.24.9.103
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  type: vmess
+  server: 172.67.167.78
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /
+    path: /lMnsZUN4/
     headers:
-      Host: site.check-looks.space
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 06 - wangyu
-  type: vless
-  server: 172.64.155.209
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 07 - wangyu
   type: vless
   server: 104.16.111.202
   port: 443
@@ -100,19 +90,20 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 08 - wangyu
+- name: 🌐 其他地区 (Other) 07 - wangyu
   type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: site.check-looks.space
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -125,7 +116,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - wangyu
   - 🌐 其他地区 (Other) 06 - wangyu
   - 🌐 其他地区 (Other) 07 - wangyu
-  - 🌐 其他地区 (Other) 08 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -138,6 +128,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - wangyu
   - 🌐 其他地区 (Other) 06 - wangyu
   - 🌐 其他地区 (Other) 07 - wangyu
-  - 🌐 其他地区 (Other) 08 - wangyu
 rules:
 - MATCH,PROXIES

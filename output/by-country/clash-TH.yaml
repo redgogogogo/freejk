@@ -8,29 +8,16 @@ proxies:
   type: vless
   server: aisplay.ais.co.th
   port: 80
-  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /atm
+    path: /put
     headers:
-      Host: d3saayob5cvi7l.cloudfront.net
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 TH 02 - wangyu
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /pro
-    headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
-- name: 🇹🇭 TH 03 - wangyu
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -43,6 +30,19 @@ proxies:
     path: /zaya
     headers:
       Host: d18hybc8il36ui.cloudfront.net
+- name: 🇹🇭 TH 03 - wangyu
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /atm
+    headers:
+      Host: d3saayob5cvi7l.cloudfront.net
 - name: 🇹🇭 TH 04 - wangyu
   type: vless
   server: aisplay.ais.co.th
