@@ -16,6 +16,15 @@ proxies:
   skip-cert-verify: true
   servername: 82.22.99.15
 - name: 🇧🇬 BG 02 - wangyu
+  type: vless
+  server: 78.232.6.168
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e2wvh8.qevdul.ir
+- name: 🇧🇬 BG 03 - wangyu
   type: ss
   server: 82.22.99.9
   port: 19999
@@ -29,6 +38,7 @@ proxy-groups:
   - AUTO
   - 🇧🇬 BG 01 - wangyu
   - 🇧🇬 BG 02 - wangyu
+  - 🇧🇬 BG 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +46,6 @@ proxy-groups:
   proxies:
   - 🇧🇬 BG 01 - wangyu
   - 🇧🇬 BG 02 - wangyu
+  - 🇧🇬 BG 03 - wangyu
 rules:
 - MATCH,PROXIES

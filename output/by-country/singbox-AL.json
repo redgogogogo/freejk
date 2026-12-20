@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - wangyu"
+        "🇦🇱 AL 01 - wangyu",
+        "🇦🇱 AL 02 - wangyu",
+        "🇦🇱 AL 03 - wangyu",
+        "🇦🇱 AL 04 - wangyu",
+        "🇦🇱 AL 05 - wangyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - wangyu"
+        "🇦🇱 AL 01 - wangyu",
+        "🇦🇱 AL 02 - wangyu",
+        "🇦🇱 AL 03 - wangyu",
+        "🇦🇱 AL 04 - wangyu",
+        "🇦🇱 AL 05 - wangyu"
       ],
       "url": "https://www.google.com/generate_204"
     },
