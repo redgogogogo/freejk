@@ -5,14 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - wangyu
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  type: vmess
+  server: 84.20.4.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
+  servername: ''
 - name: 🇵🇱 PL 02 - wangyu
   type: vless
   server: 144.31.171.12
@@ -26,18 +28,20 @@ proxies:
   type: vless
   server: 144.31.171.1
   port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - wangyu
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05 - wangyu
   type: vless
   server: 144.31.171.1
@@ -48,44 +52,15 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 06 - wangyu
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.15
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 07 - wangyu
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - wangyu
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 09 - wangyu
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 10 - wangyu
   type: vless
   server: 212.189.119.151
   port: 443
@@ -94,26 +69,51 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 11 - wangyu
+- name: 🇵🇱 PL 08 - wangyu
   type: vless
-  server: 78.232.2.237
+  server: 78.232.5.178
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 12 - wangyu
+- name: 🇵🇱 PL 09 - wangyu
+  type: vless
+  server: 78.232.32.197
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 10 - wangyu
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 11 - wangyu
   type: vmess
-  server: 178.95.224.8
-  port: 1270
+  server: 178.95.224.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.8
+  servername: None
+- name: 🇵🇱 PL 12 - wangyu
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 13 - wangyu
   type: vmess
   server: 178.95.224.15
@@ -136,44 +136,6 @@ proxies:
   servername: a7hyvz.qevdul.ir
 - name: 🇵🇱 PL 15 - wangyu
   type: vless
-  server: 212.189.119.153
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 16 - wangyu
-  type: vmess
-  server: 84.20.4.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 17 - wangyu
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 18 - wangyu
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 19 - wangyu
-  type: vless
   server: 144.31.171.20
   port: 443
   uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
@@ -181,36 +143,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 20 - wangyu
-  type: vless
-  server: 78.232.6.168
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 21 - wangyu
-  type: vless
-  server: 78.232.5.178
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 22 - wangyu
-  type: vmess
-  server: 178.95.224.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 23 - wangyu
+- name: 🇵🇱 PL 16 - wangyu
   type: vless
   server: 144.31.171.12
   port: 443
@@ -219,16 +152,52 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 24 - wangyu
+- name: 🇵🇱 PL 17 - wangyu
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 18 - wangyu
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 19 - wangyu
+  type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 20 - wangyu
   type: ss
-  server: 178.95.224.9
+  server: 84.20.4.84
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 25 - wangyu
+- name: 🇵🇱 PL 21 - wangyu
   type: vless
-  server: 78.232.32.197
+  server: 212.189.119.153
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 22 - wangyu
+  type: vless
+  server: 78.232.6.168
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
@@ -262,9 +231,6 @@ proxy-groups:
   - 🇵🇱 PL 20 - wangyu
   - 🇵🇱 PL 21 - wangyu
   - 🇵🇱 PL 22 - wangyu
-  - 🇵🇱 PL 23 - wangyu
-  - 🇵🇱 PL 24 - wangyu
-  - 🇵🇱 PL 25 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -292,8 +258,5 @@ proxy-groups:
   - 🇵🇱 PL 20 - wangyu
   - 🇵🇱 PL 21 - wangyu
   - 🇵🇱 PL 22 - wangyu
-  - 🇵🇱 PL 23 - wangyu
-  - 🇵🇱 PL 24 - wangyu
-  - 🇵🇱 PL 25 - wangyu
 rules:
 - MATCH,PROXIES

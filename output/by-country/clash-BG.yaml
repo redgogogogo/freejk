@@ -17,13 +17,16 @@ proxies:
   servername: 82.22.99.15
 - name: 🇧🇬 BG 02 - wangyu
   type: vless
-  server: 78.232.6.168
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  server: p1real5.greewebservices.ir
+  port: 1270
+  uuid: 47cac3ca-595a-4175-b77c-494e7b65fb37
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+  servername: play.googleapis.com
+  client-fingerprint: chrome
 - name: 🇧🇬 BG 03 - wangyu
   type: ss
   server: 82.22.99.9
