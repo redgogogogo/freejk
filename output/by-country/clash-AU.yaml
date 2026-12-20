@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 02 - wangyu
   type: ss
   server: 158.173.18.209
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 04 - wangyu
   type: vmess
   server: 158.173.18.208
@@ -43,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇦🇺 澳大利亚 (Australia) 05 - wangyu
   type: vmess
   server: 158.173.18.208
@@ -72,7 +72,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 08 - wangyu
   type: vmess
   server: 158.173.18.208

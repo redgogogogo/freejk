@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇬 NG 01 - wangyu",
+        "🇳🇬 NG 02 - wangyu",
+        "🇳🇬 NG 03 - wangyu"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇬 NG 01 - wangyu",
+        "🇳🇬 NG 02 - wangyu",
+        "🇳🇬 NG 03 - wangyu"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
