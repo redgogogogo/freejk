@@ -6,24 +6,6 @@ log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - wangyu
   type: vmess
-  server: 217.217.207.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.15
-- name: 🇿🇦 ZA 02 - wangyu
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 03 - wangyu
-  type: vmess
   server: 217.217.207.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -33,13 +15,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇿🇦 ZA 04 - wangyu
+- name: 🇿🇦 ZA 02 - wangyu
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 03 - wangyu
   type: ss
   server: 40.123.249.37
   port: 443
   cipher: chacha20-ietf-poly1305
   password: PahfrX9tew2RhZ9I
   udp: true
+- name: 🇿🇦 ZA 04 - wangyu
+  type: vmess
+  server: 217.217.207.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.15
 - name: 🇿🇦 ZA 05 - wangyu
   type: ss
   server: 217.217.207.18
