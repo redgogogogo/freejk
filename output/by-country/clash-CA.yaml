@@ -5,36 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - wangyu
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 02 - wangyu
-  type: ss
-  server: 178.93.212.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.96
 - name: 🇨🇦 加拿大 (Canada) 03 - wangyu
-  type: ss
-  server: 158.173.16.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.96
 - name: 🇨🇦 加拿大 (Canada) 04 - wangyu
   type: ss
-  server: 178.93.212.72
+  server: 178.93.212.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇦 加拿大 (Canada) 05 - wangyu
   type: vmess
-  server: 178.93.212.8
+  server: 178.93.212.143
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -42,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 178.93.212.143
 - name: 🇨🇦 加拿大 (Canada) 06 - wangyu
   type: vmess
   server: 23.162.200.198
@@ -55,63 +67,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 07 - wangyu
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 08 - wangyu
-  type: ss
-  server: 178.93.212.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 09 - wangyu
-  type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 10 - wangyu
-  type: vmess
-  server: 178.93.212.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.8
-- name: 🇨🇦 加拿大 (Canada) 11 - wangyu
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 12 - wangyu
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 13 - wangyu
-  type: vmess
-  server: 178.93.212.96
+  server: 178.93.212.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -119,15 +75,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.93.212.96
-- name: 🇨🇦 加拿大 (Canada) 14 - wangyu
-  type: ss
-  server: 178.93.212.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 15 - wangyu
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 08 - wangyu
   type: vmess
   server: 178.93.212.143
   port: 1270
@@ -138,16 +87,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.93.212.143
-- name: 🇨🇦 加拿大 (Canada) 16 - wangyu
-  type: ss
-  server: 178.93.212.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 17 - wangyu
+- name: 🇨🇦 加拿大 (Canada) 09 - wangyu
   type: vmess
-  server: 178.93.212.143
+  server: 178.93.212.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -155,22 +97,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.93.212.143
-- name: 🇨🇦 加拿大 (Canada) 18 - wangyu
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 10 - wangyu
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 19 - wangyu
-  type: ss
-  server: 178.93.212.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 20 - wangyu
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 11 - wangyu
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -180,13 +118,108 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 21 - wangyu
+- name: 🇨🇦 加拿大 (Canada) 12 - wangyu
   type: ss
-  server: 178.93.212.36
+  server: 178.93.212.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇨🇦 加拿大 (Canada) 13 - wangyu
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 14 - wangyu
+  type: vmess
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 15 - wangyu
+  type: ss
+  server: 178.93.212.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 16 - wangyu
+  type: vmess
+  server: 178.93.212.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.206
+- name: 🇨🇦 加拿大 (Canada) 17 - wangyu
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 18 - wangyu
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 19 - wangyu
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 20 - wangyu
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 21 - wangyu
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 22 - wangyu
   type: vmess
   server: 23.162.200.198
@@ -199,105 +232,125 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 23 - wangyu
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 104.16.231.132
+  port: 443
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: proud-serves-broadband-covering.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+    headers:
+      Host: proud-serves-broadband-covering.trycloudflare.com
 - name: 🇨🇦 加拿大 (Canada) 24 - wangyu
-  type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 25 - wangyu
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 26 - wangyu
-  type: ss
-  server: 178.93.212.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 27 - wangyu
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 28 - wangyu
-  type: ss
-  server: 178.93.212.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 29 - wangyu
-  type: ss
-  server: 178.93.212.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 30 - wangyu
-  type: ss
-  server: 178.93.212.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 31 - wangyu
-  type: ss
-  server: 178.93.212.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 32 - wangyu
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 33 - wangyu
-  type: ss
-  server: 178.93.212.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 34 - wangyu
-  type: ss
-  server: 178.93.212.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 35 - wangyu
   type: ss
   server: 178.93.212.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 36 - wangyu
+- name: 🇨🇦 加拿大 (Canada) 26 - wangyu
+  type: vmess
+  server: 178.93.212.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 27 - wangyu
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 28 - wangyu
+  type: vmess
+  server: 178.93.212.186
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 29 - wangyu
+  type: ss
+  server: 178.93.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 30 - wangyu
+  type: vmess
+  server: 178.93.212.213
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 31 - wangyu
+  type: vmess
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.8
+- name: 🇨🇦 加拿大 (Canada) 32 - wangyu
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 33 - wangyu
+  type: ss
+  server: 178.93.212.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 34 - wangyu
+  type: ss
+  server: 178.93.212.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 35 - wangyu
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -307,9 +360,16 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 36 - wangyu
+  type: ss
+  server: 178.93.212.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇦 加拿大 (Canada) 37 - wangyu
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -318,6 +378,168 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 38 - wangyu
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 39 - wangyu
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 40 - wangyu
+  type: vmess
+  server: 178.93.212.204
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 41 - wangyu
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 42 - wangyu
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 43 - wangyu
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 44 - wangyu
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 45 - wangyu
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 46 - wangyu
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 47 - wangyu
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 48 - wangyu
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 49 - wangyu
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 50 - wangyu
+  type: vmess
+  server: 178.93.212.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 51 - wangyu
+  type: ss
+  server: 178.93.212.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 52 - wangyu
+  type: vmess
+  server: 178.93.212.179
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 53 - wangyu
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 54 - wangyu
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 55 - wangyu
   type: vless
   server: 148.113.196.75
   port: 8443
@@ -331,30 +553,16 @@ proxies:
     path: /vless/
     headers:
       Host: 148.113.196.75
-- name: 🇨🇦 加拿大 (Canada) 39 - wangyu
+- name: 🇨🇦 加拿大 (Canada) 56 - wangyu
   type: ss
-  server: 178.93.212.162
+  server: 178.93.212.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 40 - wangyu
-  type: ss
-  server: 178.93.212.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 41 - wangyu
-  type: ss
-  server: 178.93.212.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 42 - wangyu
+- name: 🇨🇦 加拿大 (Canada) 57 - wangyu
   type: vmess
-  server: 178.93.212.96
+  server: 178.93.212.195
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -362,7 +570,209 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.93.212.96
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 58 - wangyu
+  type: vmess
+  server: 178.93.212.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.206
+- name: 🇨🇦 加拿大 (Canada) 59 - wangyu
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 60 - wangyu
+  type: vmess
+  server: 178.93.212.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 61 - wangyu
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 62 - wangyu
+  type: vmess
+  server: 178.93.212.213
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 63 - wangyu
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 64 - wangyu
+  type: vmess
+  server: 178.93.212.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 65 - wangyu
+  type: vmess
+  server: 178.93.212.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 66 - wangyu
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 67 - wangyu
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 68 - wangyu
+  type: vmess
+  server: 178.93.212.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 69 - wangyu
+  type: ss
+  server: 178.93.212.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 70 - wangyu
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 71 - wangyu
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 72 - wangyu
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 73 - wangyu
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 74 - wangyu
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 75 - wangyu
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 76 - wangyu
+  type: vmess
+  server: 178.93.212.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 77 - wangyu
+  type: ss
+  server: 178.93.212.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -410,6 +820,41 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 40 - wangyu
   - 🇨🇦 加拿大 (Canada) 41 - wangyu
   - 🇨🇦 加拿大 (Canada) 42 - wangyu
+  - 🇨🇦 加拿大 (Canada) 43 - wangyu
+  - 🇨🇦 加拿大 (Canada) 44 - wangyu
+  - 🇨🇦 加拿大 (Canada) 45 - wangyu
+  - 🇨🇦 加拿大 (Canada) 46 - wangyu
+  - 🇨🇦 加拿大 (Canada) 47 - wangyu
+  - 🇨🇦 加拿大 (Canada) 48 - wangyu
+  - 🇨🇦 加拿大 (Canada) 49 - wangyu
+  - 🇨🇦 加拿大 (Canada) 50 - wangyu
+  - 🇨🇦 加拿大 (Canada) 51 - wangyu
+  - 🇨🇦 加拿大 (Canada) 52 - wangyu
+  - 🇨🇦 加拿大 (Canada) 53 - wangyu
+  - 🇨🇦 加拿大 (Canada) 54 - wangyu
+  - 🇨🇦 加拿大 (Canada) 55 - wangyu
+  - 🇨🇦 加拿大 (Canada) 56 - wangyu
+  - 🇨🇦 加拿大 (Canada) 57 - wangyu
+  - 🇨🇦 加拿大 (Canada) 58 - wangyu
+  - 🇨🇦 加拿大 (Canada) 59 - wangyu
+  - 🇨🇦 加拿大 (Canada) 60 - wangyu
+  - 🇨🇦 加拿大 (Canada) 61 - wangyu
+  - 🇨🇦 加拿大 (Canada) 62 - wangyu
+  - 🇨🇦 加拿大 (Canada) 63 - wangyu
+  - 🇨🇦 加拿大 (Canada) 64 - wangyu
+  - 🇨🇦 加拿大 (Canada) 65 - wangyu
+  - 🇨🇦 加拿大 (Canada) 66 - wangyu
+  - 🇨🇦 加拿大 (Canada) 67 - wangyu
+  - 🇨🇦 加拿大 (Canada) 68 - wangyu
+  - 🇨🇦 加拿大 (Canada) 69 - wangyu
+  - 🇨🇦 加拿大 (Canada) 70 - wangyu
+  - 🇨🇦 加拿大 (Canada) 71 - wangyu
+  - 🇨🇦 加拿大 (Canada) 72 - wangyu
+  - 🇨🇦 加拿大 (Canada) 73 - wangyu
+  - 🇨🇦 加拿大 (Canada) 74 - wangyu
+  - 🇨🇦 加拿大 (Canada) 75 - wangyu
+  - 🇨🇦 加拿大 (Canada) 76 - wangyu
+  - 🇨🇦 加拿大 (Canada) 77 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -457,5 +902,40 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 40 - wangyu
   - 🇨🇦 加拿大 (Canada) 41 - wangyu
   - 🇨🇦 加拿大 (Canada) 42 - wangyu
+  - 🇨🇦 加拿大 (Canada) 43 - wangyu
+  - 🇨🇦 加拿大 (Canada) 44 - wangyu
+  - 🇨🇦 加拿大 (Canada) 45 - wangyu
+  - 🇨🇦 加拿大 (Canada) 46 - wangyu
+  - 🇨🇦 加拿大 (Canada) 47 - wangyu
+  - 🇨🇦 加拿大 (Canada) 48 - wangyu
+  - 🇨🇦 加拿大 (Canada) 49 - wangyu
+  - 🇨🇦 加拿大 (Canada) 50 - wangyu
+  - 🇨🇦 加拿大 (Canada) 51 - wangyu
+  - 🇨🇦 加拿大 (Canada) 52 - wangyu
+  - 🇨🇦 加拿大 (Canada) 53 - wangyu
+  - 🇨🇦 加拿大 (Canada) 54 - wangyu
+  - 🇨🇦 加拿大 (Canada) 55 - wangyu
+  - 🇨🇦 加拿大 (Canada) 56 - wangyu
+  - 🇨🇦 加拿大 (Canada) 57 - wangyu
+  - 🇨🇦 加拿大 (Canada) 58 - wangyu
+  - 🇨🇦 加拿大 (Canada) 59 - wangyu
+  - 🇨🇦 加拿大 (Canada) 60 - wangyu
+  - 🇨🇦 加拿大 (Canada) 61 - wangyu
+  - 🇨🇦 加拿大 (Canada) 62 - wangyu
+  - 🇨🇦 加拿大 (Canada) 63 - wangyu
+  - 🇨🇦 加拿大 (Canada) 64 - wangyu
+  - 🇨🇦 加拿大 (Canada) 65 - wangyu
+  - 🇨🇦 加拿大 (Canada) 66 - wangyu
+  - 🇨🇦 加拿大 (Canada) 67 - wangyu
+  - 🇨🇦 加拿大 (Canada) 68 - wangyu
+  - 🇨🇦 加拿大 (Canada) 69 - wangyu
+  - 🇨🇦 加拿大 (Canada) 70 - wangyu
+  - 🇨🇦 加拿大 (Canada) 71 - wangyu
+  - 🇨🇦 加拿大 (Canada) 72 - wangyu
+  - 🇨🇦 加拿大 (Canada) 73 - wangyu
+  - 🇨🇦 加拿大 (Canada) 74 - wangyu
+  - 🇨🇦 加拿大 (Canada) 75 - wangyu
+  - 🇨🇦 加拿大 (Canada) 76 - wangyu
+  - 🇨🇦 加拿大 (Canada) 77 - wangyu
 rules:
 - MATCH,PROXIES

@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - wangyu
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇷 HR 02 - wangyu
   type: vmess
   server: 82.47.142.8
   port: 1270
@@ -14,14 +21,51 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇭🇷 HR 02 - wangyu
-  type: ss
-  server: 82.47.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  servername: 82.47.142.8
+- name: 🇭🇷 HR 03 - wangyu
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.8
+- name: 🇭🇷 HR 04 - wangyu
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.8
+- name: 🇭🇷 HR 05 - wangyu
+  type: vmess
+  server: 82.47.142.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.17
+- name: 🇭🇷 HR 06 - wangyu
+  type: vmess
+  server: 82.47.142.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +73,10 @@ proxy-groups:
   - AUTO
   - 🇭🇷 HR 01 - wangyu
   - 🇭🇷 HR 02 - wangyu
+  - 🇭🇷 HR 03 - wangyu
+  - 🇭🇷 HR 04 - wangyu
+  - 🇭🇷 HR 05 - wangyu
+  - 🇭🇷 HR 06 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +84,9 @@ proxy-groups:
   proxies:
   - 🇭🇷 HR 01 - wangyu
   - 🇭🇷 HR 02 - wangyu
+  - 🇭🇷 HR 03 - wangyu
+  - 🇭🇷 HR 04 - wangyu
+  - 🇭🇷 HR 05 - wangyu
+  - 🇭🇷 HR 06 - wangyu
 rules:
 - MATCH,PROXIES

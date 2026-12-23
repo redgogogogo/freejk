@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇲 TM 01 - wangyu",
+        "🇹🇲 TM 02 - wangyu",
+        "🇹🇲 TM 03 - wangyu",
+        "🇹🇲 TM 04 - wangyu"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇲 TM 01 - wangyu",
+        "🇹🇲 TM 02 - wangyu",
+        "🇹🇲 TM 03 - wangyu",
+        "🇹🇲 TM 04 - wangyu"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

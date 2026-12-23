@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇸 RS 01 - wangyu"
+        "🇷🇸 RS 01 - wangyu",
+        "🇷🇸 RS 02 - wangyu",
+        "🇷🇸 RS 03 - wangyu",
+        "🇷🇸 RS 04 - wangyu",
+        "🇷🇸 RS 05 - wangyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇸 RS 01 - wangyu"
+        "🇷🇸 RS 01 - wangyu",
+        "🇷🇸 RS 02 - wangyu",
+        "🇷🇸 RS 03 - wangyu",
+        "🇷🇸 RS 04 - wangyu",
+        "🇷🇸 RS 05 - wangyu"
       ],
       "url": "https://www.google.com/generate_204"
     },
