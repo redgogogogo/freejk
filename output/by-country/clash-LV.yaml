@@ -17,17 +17,6 @@ proxies:
   servername: None
 - name: 🇱🇻 LV 02 - wangyu
   type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.6
-- name: 🇱🇻 LV 03 - wangyu
-  type: vmess
   server: 87.82.206.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇱🇻 LV 04 - wangyu
+- name: 🇱🇻 LV 03 - wangyu
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -47,7 +36,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 04 - wangyu
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇱🇻 LV 05 - wangyu
   type: vmess
   server: 87.82.206.17
@@ -58,8 +58,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇱🇻 LV 06 - wangyu
+  type: vmess
+  server: 87.82.206.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.6
+- name: 🇱🇻 LV 07 - wangyu
   type: vmess
   server: 87.82.206.8
   port: 1270
@@ -70,17 +81,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.206.8
-- name: 🇱🇻 LV 07 - wangyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select

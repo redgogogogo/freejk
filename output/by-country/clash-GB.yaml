@@ -5,50 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - wangyu
-  type: ss
-  server: 38.114.120.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 02 - wangyu
-  type: ss
-  server: 198.244.202.215
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 03 - wangyu
-  type: ss
-  server: 172.99.190.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 04 - wangyu
-  type: ss
-  server: 149.7.16.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 05 - wangyu
-  type: vless
-  server: 57.129.130.10
-  port: 52014
-  uuid: bca740c6-6704-48ba-99da-7d7a31768d73
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-- name: 🇬🇧 英国 (United Kingdom) 06 - wangyu
   type: vmess
-  server: 87.85.245.8
+  server: 158.173.134.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -56,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.85.245.8
-- name: 🇬🇧 英国 (United Kingdom) 07 - wangyu
+  servername: 158.173.134.208
+- name: 🇬🇧 英国 (United Kingdom) 02 - wangyu
   type: vmess
-  server: 87.82.61.6
+  server: 212.135.83.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -67,35 +25,39 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.61.6
-- name: 🇬🇧 英国 (United Kingdom) 08 - wangyu
-  type: ss
-  server: 149.7.16.30
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 09 - wangyu
-  type: ss
-  server: 87.82.61.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 10 - wangyu
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 03 - wangyu
   type: vmess
-  server: 87.82.61.35
-  port: 1270
+  server: 87.83.1.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.61.35
-- name: 🇬🇧 英国 (United Kingdom) 11 - wangyu
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 04 - wangyu
+  type: ss
+  server: 149.7.16.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 05 - wangyu
   type: vmess
-  server: 87.82.61.89
+  server: 87.83.1.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 06 - wangyu
+  type: vmess
+  server: 38.114.120.212
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -104,31 +66,70 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 12 - wangyu
+- name: 🇬🇧 英国 (United Kingdom) 07 - wangyu
   type: vmess
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  server: 87.82.61.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: None
+  servername: 87.82.61.69
+- name: 🇬🇧 英国 (United Kingdom) 08 - wangyu
+  type: ss
+  server: 87.82.61.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 09 - wangyu
+  type: vmess
+  server: 149.7.16.228
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇬🇧 英国 (United Kingdom) 10 - wangyu
+  type: vmess
+  server: 82.110.60.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 11 - wangyu
+  type: ss
+  server: 38.114.120.242
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 12 - wangyu
+  type: ss
+  server: 149.7.16.66
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇬🇧 英国 (United Kingdom) 13 - wangyu
   type: ss
-  server: 38.114.120.100
+  server: 87.82.61.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 14 - wangyu
   type: vmess
-  server: 87.82.61.80
+  server: 87.82.61.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -136,10 +137,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.61.17
 - name: 🇬🇧 英国 (United Kingdom) 15 - wangyu
   type: ss
-  server: 149.7.16.86
+  server: 87.82.61.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -154,10 +155,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.1.42
+  servername: None
 - name: 🇬🇧 英国 (United Kingdom) 17 - wangyu
   type: vmess
-  server: 87.83.1.42
+  server: 87.82.61.78
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -165,10 +166,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 87.82.61.78
 - name: 🇬🇧 英国 (United Kingdom) 18 - wangyu
+  type: ss
+  server: 198.244.202.215
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 19 - wangyu
+  type: ss
+  server: 142.202.51.113
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 20 - wangyu
   type: vmess
-  server: 38.114.120.242
+  server: 87.82.61.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -177,34 +192,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 19 - wangyu
-  type: vless
-  server: 18.171.108.153
-  port: 443
-  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+- name: 🇬🇧 英国 (United Kingdom) 21 - wangyu
+  type: vmess
+  server: 212.135.83.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aws13-e282.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
-    headers:
-      Host: 18.171.108.153
-- name: 🇬🇧 英国 (United Kingdom) 20 - wangyu
-  type: ss
-  server: 87.82.61.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 21 - wangyu
-  type: ss
-  server: 87.82.61.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 212.135.83.6
 - name: 🇬🇧 英国 (United Kingdom) 22 - wangyu
   type: vmess
   server: 158.173.134.208
@@ -218,7 +216,7 @@ proxies:
   servername: None
 - name: 🇬🇧 英国 (United Kingdom) 23 - wangyu
   type: vmess
-  server: 83.245.45.8
+  server: 149.7.16.240
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -226,15 +224,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 83.245.45.8
+  servername: ''
 - name: 🇬🇧 英国 (United Kingdom) 24 - wangyu
-  type: ss
-  server: 142.202.51.113
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 25 - wangyu
   type: vmess
   server: 87.82.61.24
   port: 11371
@@ -245,316 +236,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.61.24
+- name: 🇬🇧 英国 (United Kingdom) 25 - wangyu
+  type: ss
+  server: 38.114.120.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇬🇧 英国 (United Kingdom) 26 - wangyu
-  type: vmess
-  server: 87.83.1.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 27 - wangyu
-  type: vmess
-  server: 149.7.16.240
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 28 - wangyu
-  type: ss
-  server: 198.244.201.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 29 - wangyu
-  type: ss
-  server: 172.99.190.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 30 - wangyu
-  type: ss
-  server: 87.82.61.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 31 - wangyu
-  type: vmess
-  server: 87.83.1.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.1.33
-- name: 🇬🇧 英国 (United Kingdom) 32 - wangyu
-  type: vmess
-  server: 87.85.245.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.85.245.6
-- name: 🇬🇧 英国 (United Kingdom) 33 - wangyu
-  type: ss
-  server: 172.99.190.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 34 - wangyu
-  type: vless
-  server: aws13-e282.ir-learn.com
-  port: 443
-  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws13-e282.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
-    headers:
-      Host: aws13-e282.ir-learn.com
-- name: 🇬🇧 英国 (United Kingdom) 35 - wangyu
-  type: ss
-  server: 172.99.190.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 36 - wangyu
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 37 - wangyu
-  type: ss
-  server: 172.99.190.13
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 38 - wangyu
-  type: ss
-  server: 149.7.16.66
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 39 - wangyu
-  type: ss
-  server: 87.82.61.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 40 - wangyu
-  type: vmess
-  server: 87.83.1.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.1.24
-- name: 🇬🇧 英国 (United Kingdom) 41 - wangyu
-  type: ss
-  server: 87.82.61.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 42 - wangyu
-  type: vmess
-  server: 212.135.83.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 212.135.83.6
-- name: 🇬🇧 英国 (United Kingdom) 43 - wangyu
-  type: ss
-  server: 87.82.61.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 44 - wangyu
-  type: vmess
-  server: 87.82.61.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.87
-- name: 🇬🇧 英国 (United Kingdom) 45 - wangyu
-  type: vmess
-  server: 142.202.51.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 46 - wangyu
-  type: ss
-  server: 87.82.61.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 47 - wangyu
-  type: vmess
-  server: 87.82.61.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 48 - wangyu
-  type: vmess
-  server: 38.114.120.212
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 49 - wangyu
-  type: vmess
-  server: 158.173.134.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.134.208
-- name: 🇬🇧 英国 (United Kingdom) 50 - wangyu
-  type: ss
-  server: 142.202.51.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 51 - wangyu
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 52 - wangyu
-  type: vmess
-  server: 212.135.83.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 53 - wangyu
-  type: vless
-  server: aws13-e282.ir-learn.com
-  port: 443
-  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws13-e282.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
-    headers:
-      Host: aws13-e282.ir-learn.com
-- name: 🇬🇧 英国 (United Kingdom) 54 - wangyu
-  type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 55 - wangyu
-  type: ss
-  server: 38.114.120.242
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 56 - wangyu
-  type: ss
-  server: 158.173.134.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 57 - wangyu
-  type: ss
-  server: 66.163.117.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 58 - wangyu
-  type: ss
-  server: 172.99.190.228
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 59 - wangyu
-  type: vmess
-  server: 87.82.61.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.69
-- name: 🇬🇧 英国 (United Kingdom) 60 - wangyu
   type: vmess
   server: 87.82.61.24
   port: 11371
@@ -565,9 +254,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 61 - wangyu
+- name: 🇬🇧 英国 (United Kingdom) 27 - wangyu
   type: vmess
-  server: 87.83.1.24
+  server: 87.83.1.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -575,29 +264,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 62 - wangyu
+  servername: 87.83.1.33
+- name: 🇬🇧 英国 (United Kingdom) 28 - wangyu
   type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  server: 149.7.16.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 63 - wangyu
+- name: 🇬🇧 英国 (United Kingdom) 29 - wangyu
+  type: ss
+  server: 172.99.190.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 30 - wangyu
   type: vmess
-  server: 87.82.61.17
+  server: 87.82.61.80
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.17
-- name: 🇬🇧 英国 (United Kingdom) 64 - wangyu
-  type: vmess
-  server: 87.83.1.15
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -605,9 +290,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 65 - wangyu
+- name: 🇬🇧 英国 (United Kingdom) 31 - wangyu
   type: vmess
-  server: 87.82.61.125
+  server: 87.82.61.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -615,17 +300,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.61.125
-- name: 🇬🇧 英国 (United Kingdom) 66 - wangyu
-  type: ss
-  server: 149.7.16.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 67 - wangyu
+  servername: 87.82.61.35
+- name: 🇬🇧 英国 (United Kingdom) 32 - wangyu
   type: vmess
-  server: 87.82.61.69
+  server: 87.82.61.87
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -633,8 +311,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 68 - wangyu
+  servername: 87.82.61.87
+- name: 🇬🇧 英国 (United Kingdom) 33 - wangyu
+  type: ss
+  server: 172.99.190.21
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 34 - wangyu
   type: vmess
   server: 185.176.206.6
   port: 11371
@@ -645,7 +330,274 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 69 - wangyu
+- name: 🇬🇧 英国 (United Kingdom) 35 - wangyu
+  type: vmess
+  server: 87.85.245.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.85.245.8
+- name: 🇬🇧 英国 (United Kingdom) 36 - wangyu
+  type: ss
+  server: 172.99.190.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 37 - wangyu
+  type: vmess
+  server: 83.245.45.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 83.245.45.8
+- name: 🇬🇧 英国 (United Kingdom) 38 - wangyu
+  type: ss
+  server: 87.82.61.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 39 - wangyu
+  type: ss
+  server: 149.7.16.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 40 - wangyu
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 41 - wangyu
+  type: ss
+  server: 185.176.206.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 42 - wangyu
+  type: ss
+  server: 172.99.190.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 43 - wangyu
+  type: ss
+  server: 87.82.61.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 44 - wangyu
+  type: vmess
+  server: 38.114.120.242
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 45 - wangyu
+  type: ss
+  server: 142.202.51.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 46 - wangyu
+  type: ss
+  server: 172.99.190.228
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 47 - wangyu
+  type: vless
+  server: 18.171.108.153
+  port: 443
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws13-e282.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+    headers:
+      Host: 18.171.108.153
+- name: 🇬🇧 英国 (United Kingdom) 48 - wangyu
+  type: vless
+  server: 18.171.108.153
+  port: 443
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws13-e282.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+    headers:
+      Host: 18.171.108.153
+- name: 🇬🇧 英国 (United Kingdom) 49 - wangyu
+  type: ss
+  server: 38.114.120.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 50 - wangyu
+  type: ss
+  server: 38.114.120.100
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 51 - wangyu
+  type: ss
+  server: 87.82.61.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 52 - wangyu
+  type: vless
+  server: aws13-e282.ir-learn.com
+  port: 443
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws13-e282.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+    headers:
+      Host: aws13-e282.ir-learn.com
+- name: 🇬🇧 英国 (United Kingdom) 53 - wangyu
+  type: ss
+  server: 38.114.120.100
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 54 - wangyu
+  type: ss
+  server: 172.99.190.13
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 55 - wangyu
+  type: vmess
+  server: 87.82.61.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.6
+- name: 🇬🇧 英国 (United Kingdom) 56 - wangyu
+  type: ss
+  server: 198.244.201.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 57 - wangyu
+  type: vmess
+  server: 57.129.132.223
+  port: 80
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: google.com
+- name: 🇬🇧 英国 (United Kingdom) 58 - wangyu
+  type: vmess
+  server: 87.83.1.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 59 - wangyu
+  type: vmess
+  server: 87.85.245.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.85.245.6
+- name: 🇬🇧 英国 (United Kingdom) 60 - wangyu
+  type: ss
+  server: 38.114.120.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 61 - wangyu
+  type: vmess
+  server: 87.82.61.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.125
+- name: 🇬🇧 英国 (United Kingdom) 62 - wangyu
+  type: vless
+  server: 51.24.252.205
+  port: 443
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws94-bffb.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
+    headers:
+      Host: 51.24.252.205
+- name: 🇬🇧 英国 (United Kingdom) 63 - wangyu
+  type: ss
+  server: 87.83.1.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 64 - wangyu
   type: vmess
   server: 87.82.61.78
   port: 11371
@@ -655,17 +607,132 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.61.78
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 65 - wangyu
+  type: vmess
+  server: 87.83.1.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.1.42
+- name: 🇬🇧 英国 (United Kingdom) 66 - wangyu
+  type: vless
+  server: 51.24.71.12
+  port: 443
+  uuid: 576e7234-470e-4fef-b094-6d1ddad49d35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws49-1d3e.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo
+    headers:
+      Host: 51.24.71.12
+- name: 🇬🇧 英国 (United Kingdom) 67 - wangyu
+  type: ss
+  server: 158.173.134.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 68 - wangyu
+  type: ss
+  server: 172.99.190.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 69 - wangyu
+  type: vless
+  server: aws13-e282.ir-learn.com
+  port: 443
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws13-e282.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+    headers:
+      Host: aws13-e282.ir-learn.com
 - name: 🇬🇧 英国 (United Kingdom) 70 - wangyu
   type: ss
-  server: 38.114.120.191
+  server: 87.82.61.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 71 - wangyu
+  type: vmess
+  server: 87.83.1.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.1.24
+- name: 🇬🇧 英国 (United Kingdom) 72 - wangyu
   type: ss
-  server: 87.82.61.27
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 73 - wangyu
+  type: vmess
+  server: 149.7.16.228
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 74 - wangyu
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 75 - wangyu
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 76 - wangyu
+  type: ss
+  server: 87.82.61.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 77 - wangyu
+  type: vmess
+  server: 87.82.61.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 78 - wangyu
+  type: ss
+  server: 149.7.16.86
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -746,6 +813,13 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 69 - wangyu
   - 🇬🇧 英国 (United Kingdom) 70 - wangyu
   - 🇬🇧 英国 (United Kingdom) 71 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 72 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 73 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 74 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 75 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 76 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 77 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 78 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -822,5 +896,12 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 69 - wangyu
   - 🇬🇧 英国 (United Kingdom) 70 - wangyu
   - 🇬🇧 英国 (United Kingdom) 71 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 72 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 73 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 74 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 75 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 76 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 77 - wangyu
+  - 🇬🇧 英国 (United Kingdom) 78 - wangyu
 rules:
 - MATCH,PROXIES
