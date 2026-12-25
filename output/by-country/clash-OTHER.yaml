@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - wangyu
   type: vless
-  server: 188.114.96.3
+  server: 104.21.0.1
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -20,18 +20,74 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - wangyu
   type: vless
-  server: 104.21.33.59
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 172.66.40.229
+  port: 2096
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: freenettunneling.sahanwickraramasinghe.tech
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: 🌐 其他地区 (Other) 03 - wangyu
+  type: vless
+  server: 104.21.24.165
+  port: 443
+  uuid: 5eae7479-a9e0-46e7-af35-0bf270fcf92b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn1.salamfox.ir
+  network: ws
+  ws-opts:
+    path: /5eae7479-a9e0-46e7-af35-0bf270fcf92b
+    headers:
+      Host: cdn1.salamfox.ir
+- name: 🌐 其他地区 (Other) 04 - wangyu
+  type: vless
+  server: www.pcmag.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 05 - wangyu
+  type: vless
+  server: 104.21.83.94
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 06 - wangyu
+  type: vless
+  server: 104.16.231.132
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lay-prairie-corporation-lines.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /AXiiovrXQp
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +95,10 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - wangyu
   - 🌐 其他地区 (Other) 02 - wangyu
+  - 🌐 其他地区 (Other) 03 - wangyu
+  - 🌐 其他地区 (Other) 04 - wangyu
+  - 🌐 其他地区 (Other) 05 - wangyu
+  - 🌐 其他地区 (Other) 06 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +106,9 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - wangyu
   - 🌐 其他地区 (Other) 02 - wangyu
+  - 🌐 其他地区 (Other) 03 - wangyu
+  - 🌐 其他地区 (Other) 04 - wangyu
+  - 🌐 其他地区 (Other) 05 - wangyu
+  - 🌐 其他地区 (Other) 06 - wangyu
 rules:
 - MATCH,PROXIES
