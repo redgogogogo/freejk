@@ -6,24 +6,12 @@ log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - wangyu
   type: ss
-  server: 155.117.141.18
+  server: 155.117.141.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇳 印度 (India) 02 - wangyu
-  type: vless
-  server: 178.212.35.198
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 03 - wangyu
   type: vmess
   server: 155.117.141.6
   port: 11371
@@ -34,9 +22,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇳 印度 (India) 03 - wangyu
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇳 印度 (India) 04 - wangyu
   type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,8 +57,8 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 06 - wangyu
   type: vmess
-  server: 155.117.141.17
-  port: 1270
+  server: 155.117.141.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -68,23 +67,23 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇳 印度 (India) 07 - wangyu
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 08 - wangyu
   type: ss
   server: 155.117.141.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇮🇳 印度 (India) 08 - wangyu
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 09 - wangyu
   type: vmess
   server: 155.117.141.6
@@ -109,29 +108,18 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 11 - wangyu
   type: vmess
-  server: 155.117.141.15
-  port: 11371
+  server: 155.117.141.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇳 印度 (India) 12 - wangyu
   type: vmess
-  server: 155.117.141.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 13 - wangyu
-  type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -140,6 +128,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇳 印度 (India) 13 - wangyu
+  type: vless
+  server: 178.212.35.198
+  port: 443
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - name: 🇮🇳 印度 (India) 14 - wangyu
   type: vmess
   server: 155.117.141.17
@@ -153,7 +153,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 15 - wangyu
   type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -165,6 +165,39 @@ proxies:
 - name: 🇮🇳 印度 (India) 16 - wangyu
   type: vmess
   server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 17 - wangyu
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇳 印度 (India) 18 - wangyu
+  type: vmess
+  server: 155.117.141.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 19 - wangyu
+  type: vmess
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -194,6 +227,9 @@ proxy-groups:
   - 🇮🇳 印度 (India) 14 - wangyu
   - 🇮🇳 印度 (India) 15 - wangyu
   - 🇮🇳 印度 (India) 16 - wangyu
+  - 🇮🇳 印度 (India) 17 - wangyu
+  - 🇮🇳 印度 (India) 18 - wangyu
+  - 🇮🇳 印度 (India) 19 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -215,5 +251,8 @@ proxy-groups:
   - 🇮🇳 印度 (India) 14 - wangyu
   - 🇮🇳 印度 (India) 15 - wangyu
   - 🇮🇳 印度 (India) 16 - wangyu
+  - 🇮🇳 印度 (India) 17 - wangyu
+  - 🇮🇳 印度 (India) 18 - wangyu
+  - 🇮🇳 印度 (India) 19 - wangyu
 rules:
 - MATCH,PROXIES

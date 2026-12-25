@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - wangyu
   type: vless
-  server: 104.18.40.199
+  server: 172.67.161.104
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,49 +20,21 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - wangyu
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  server: 104.17.139.125
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /
     headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 03 - wangyu
   type: vless
-  server: www.hltv.org
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 04 - wangyu
-  type: vless
-  server: 104.19.149.171
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 05 - wangyu
-  type: vless
-  server: 172.67.156.147
+  server: 104.21.219.160
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -71,51 +43,23 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 06 - wangyu
+- name: 🌐 其他地区 (Other) 04 - wangyu
   type: vless
-  server: 104.16.230.132
+  server: 104.18.99.69
   port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /AXiiovrXQp
-    headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
-- name: 🌐 其他地区 (Other) 07 - wangyu
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 08 - wangyu
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -125,10 +69,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - wangyu
   - 🌐 其他地区 (Other) 03 - wangyu
   - 🌐 其他地区 (Other) 04 - wangyu
-  - 🌐 其他地区 (Other) 05 - wangyu
-  - 🌐 其他地区 (Other) 06 - wangyu
-  - 🌐 其他地区 (Other) 07 - wangyu
-  - 🌐 其他地区 (Other) 08 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -138,9 +78,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - wangyu
   - 🌐 其他地区 (Other) 03 - wangyu
   - 🌐 其他地区 (Other) 04 - wangyu
-  - 🌐 其他地区 (Other) 05 - wangyu
-  - 🌐 其他地区 (Other) 06 - wangyu
-  - 🌐 其他地区 (Other) 07 - wangyu
-  - 🌐 其他地区 (Other) 08 - wangyu
 rules:
 - MATCH,PROXIES
