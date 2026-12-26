@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - wangyu"
+        "🇰🇿 KZ 01 - wangyu",
+        "🇰🇿 KZ 02 - wangyu",
+        "🇰🇿 KZ 03 - wangyu",
+        "🇰🇿 KZ 04 - wangyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - wangyu"
+        "🇰🇿 KZ 01 - wangyu",
+        "🇰🇿 KZ 02 - wangyu",
+        "🇰🇿 KZ 03 - wangyu",
+        "🇰🇿 KZ 04 - wangyu"
       ],
       "url": "https://www.google.com/generate_204"
     },
